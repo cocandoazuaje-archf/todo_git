@@ -1,0 +1,1 @@
+ffplay -an "video.mov" & say -f texto
